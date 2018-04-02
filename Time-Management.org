@@ -1,0 +1,9 @@
+# Time Management
+
+_Time management will correspond repository commits from 2.4._
+
+| Date  | Hours | Done |
+|-------+-------+------|
+| 01.01.1970 | 1 | Lorem | 
+| 02.01.1970 | 2 | Ipsum dolorem |
+| 03.01.1970 | 3 | Sit amet |
